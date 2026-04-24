@@ -1,0 +1,34 @@
+---
+title: "Regression Discontinuity Assignment"
+format:
+  html:
+    embed-resources: true
+---
+
+This report documents your implementation for Lee-style sharp and fuzzy regression discontinuity. Run `python scripts/run_pipeline.py` from the project root before completing this file, then read values from `output/results.json`.
+
+## Sharp RD design
+
+| quantity | value |
+|---|---:|
+| true_jump | |
+| naive_difference_in_means | |
+| local_linear_jump | |
+
+## Fuzzy RD design
+
+| quantity | value |
+|---|---:|
+| true_itt_jump | |
+| true_first_stage_jump | |
+| true_late | |
+| naive_itt_y | |
+| naive_first_stage | |
+| naive_wald | |
+| local_linear_itt_y | |
+| local_linear_first_stage | |
+| local_linear_late | |
+
+## Brief interpretation
+
+Explain why the naive treated-control mean difference is not the sharp RD estimand and why the fuzzy RD Wald ratio is a local treatment effect recovered from reduced-form and first-stage jumps at the cutoff.
